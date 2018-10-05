@@ -5,7 +5,7 @@ Home Management Automation Systems
 
 Water sensors:  
 
-* Bare wire pair around internal perimeter of building on floor if carpeted under carpet.
+* Bare wire pair around internal perimeter of building on floor.  If carpeted under carpet.
 * Sensor pucks near each water using aparatus
 
 
